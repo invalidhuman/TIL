@@ -19,7 +19,9 @@
 
 ### 🖥️ OS (운영체제)
 
+- [CPU 스케줄링](./OS/CPU%20%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81.md)
 - [프로세스(Process)와 스레드(Thread)의 정의 및 차이](./OS/%EB%A9%80%ED%8B%B0%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%99%80%EB%A9%80%ED%8B%B0%EC%8A%A4%EB%A0%88%EB%93%9C.md)
+- [스레드와 멀티스레딩](./OS/%EC%8A%A4%EB%A0%88%EB%93%9C%EC%99%80%20%EB%A9%80%ED%8B%B0%EC%8A%A4%EB%A0%88%EB%94%A9.md)
 
 ### 🧩 Algorithm
 
