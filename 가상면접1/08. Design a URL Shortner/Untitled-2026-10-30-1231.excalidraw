@@ -38,8 +38,8 @@
 		{
 			"id": "W98wZk8x",
 			"type": "text",
-			"x": 380.6666564941406,
-			"y": 255.16668701171875,
+			"x": 376.894871998408,
+			"y": 247.62320208052756,
 			"width": 98.39996337890625,
 			"height": 25,
 			"angle": 0,
@@ -55,11 +55,11 @@
 			"index": "a1",
 			"roundness": null,
 			"seed": 2051793105,
-			"version": 60,
-			"versionNonce": 748930970,
+			"version": 65,
+			"versionNonce": 459397883,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1793880331652,
+			"updated": 1798451339285,
 			"created": 1792015546249,
 			"locked": false,
 			"text": "기능적 설계",
@@ -74,7 +74,8 @@
 			"lineHeight": 1.25,
 			"labelPosition": null,
 			"hasTextLink": false,
-			"rawText": "기능적 설계"
+			"rawText": "기능적 설계",
+			"link": null
 		},
 		{
 			"id": "J7kgbnyBYQAe1ReyRsYGf",
@@ -303,7 +304,8 @@
 			"lineHeight": 1.25,
 			"labelPosition": null,
 			"hasTextLink": false,
-			"rawText": "상세 설계"
+			"rawText": "상세 설계",
+			"link": null
 		},
 		{
 			"id": "x9dOG2kO",
@@ -325,11 +327,11 @@
 			"index": "a9",
 			"roundness": null,
 			"seed": 1348596674,
-			"version": 99,
-			"versionNonce": 1883455066,
+			"version": 100,
+			"versionNonce": 1227107413,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1793880282848,
+			"updated": 1798451368651,
 			"created": 1793275629186,
 			"locked": false,
 			"text": "1. Url 이 무엇일까?\n 넷상에서 주소로 사용\n 주소를 구성하는 요소: ",
@@ -427,13 +429,14 @@
 			"lineHeight": 1.25,
 			"labelPosition": null,
 			"hasTextLink": false,
-			"rawText": "2. URL을 단축하기 위해 필요한건?\na) 짧아야한다\nb) 겹치면 안된다 \nc) 유추할 수 없어야한다 \n-> hash "
+			"rawText": "2. URL을 단축하기 위해 필요한건?\na) 짧아야한다\nb) 겹치면 안된다 \nc) 유추할 수 없어야한다 \n-> hash ",
+			"link": null
 		},
 		{
 			"id": "QhNitOT6",
 			"type": "text",
-			"x": 401.0599773240861,
-			"y": 348.57952236451524,
+			"x": 397.2881928283535,
+			"y": 341.03603743332405,
 			"width": 318.9998779296875,
 			"height": 50,
 			"angle": 0,
@@ -449,11 +452,11 @@
 			"index": "aE",
 			"roundness": null,
 			"seed": 1823721602,
-			"version": 105,
-			"versionNonce": 376442246,
+			"version": 111,
+			"versionNonce": 599459195,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1793880332339,
+			"updated": 1798451339972,
 			"created": 1793275857706,
 			"locked": false,
 			"text": "1. url 단축기능\n2. url 접속 시 원래 주소를 반환하기 ",
@@ -473,8 +476,8 @@
 		{
 			"id": "6eAFOG40",
 			"type": "text",
-			"x": 952.6342513472907,
-			"y": 333.0346752353107,
+			"x": 950.1196723099529,
+			"y": 326.74843779265143,
 			"width": 750.7796630859375,
 			"height": 525,
 			"angle": 0,
@@ -490,11 +493,11 @@
 			"index": "aF",
 			"roundness": null,
 			"seed": 109860766,
-			"version": 767,
-			"versionNonce": 1173829850,
+			"version": 770,
+			"versionNonce": 1069903163,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1793880342756,
+			"updated": 1798451350802,
 			"created": 1793275905943,
 			"locked": false,
 			"text": "1. 90일 기간 -> 구독형 \n2. 사용성 \n   - 충돌 방지 하나의 단축된거에는 하나의 원본 주소만 1:1\n\n3. 가용성\n   - 서비스 다운타임 5분 - > 클러스터 , 마스터-슬레이브 \n   - 서버 장애 복구 \n4. 저장 용량\n   - 읽기 > 쓰기\n   - 조회 성능 fast \n      -> 캐시 \n5. url 포맷팅\n   몇글자 지원할건지 8~12글자 (숫자+영어(대/소문자))\n\n6. DAU\n   - 하루에 1억개 쓰기 지원    - 월에 30억개\n\n7. 보안\n - DDos 방지 -> 1시간에 100번 이상 요청한 ip는 블랙리스트로 차단하겠다 같은 정책 \n-> API Gateway \n ",
@@ -509,7 +512,8 @@
 			"lineHeight": 1.25,
 			"labelPosition": null,
 			"hasTextLink": false,
-			"rawText": "1. 90일 기간 -> 구독형 \n2. 사용성 \n   - 충돌 방지 하나의 단축된거에는 하나의 원본 주소만 1:1\n\n3. 가용성\n   - 서비스 다운타임 5분 - > 클러스터 , 마스터-슬레이브 \n   - 서버 장애 복구 \n4. 저장 용량\n   - 읽기 > 쓰기\n   - 조회 성능 fast \n      -> 캐시 \n5. url 포맷팅\n   몇글자 지원할건지 8~12글자 (숫자+영어(대/소문자))\n\n6. DAU\n   - 하루에 1억개 쓰기 지원    - 월에 30억개\n\n7. 보안\n - DDos 방지 -> 1시간에 100번 이상 요청한 ip는 블랙리스트로 차단하겠다 같은 정책 \n-> API Gateway \n "
+			"rawText": "1. 90일 기간 -> 구독형 \n2. 사용성 \n   - 충돌 방지 하나의 단축된거에는 하나의 원본 주소만 1:1\n\n3. 가용성\n   - 서비스 다운타임 5분 - > 클러스터 , 마스터-슬레이브 \n   - 서버 장애 복구 \n4. 저장 용량\n   - 읽기 > 쓰기\n   - 조회 성능 fast \n      -> 캐시 \n5. url 포맷팅\n   몇글자 지원할건지 8~12글자 (숫자+영어(대/소문자))\n\n6. DAU\n   - 하루에 1억개 쓰기 지원    - 월에 30억개\n\n7. 보안\n - DDos 방지 -> 1시간에 100번 이상 요청한 ip는 블랙리스트로 차단하겠다 같은 정책 \n-> API Gateway \n ",
+			"link": null
 		},
 		{
 			"id": "uzFvm2jr",
@@ -550,7 +554,8 @@
 			"lineHeight": 1.25,
 			"labelPosition": null,
 			"hasTextLink": false,
-			"rawText": "알파벳 대소문자 + 숫자(10진) => 62^n 으로 계산 \n\n- 1억개/일 * 90일 = 90억개\n\n- 62^5 = 916,132,832 (약 0억개) < 90억\n\n- 62^6 = 약 568억개 >= 90억\n\n따라서 최소 6글자를 지원해야함"
+			"rawText": "알파벳 대소문자 + 숫자(10진) => 62^n 으로 계산 \n\n- 1억개/일 * 90일 = 90억개\n\n- 62^5 = 916,132,832 (약 0억개) < 90억\n\n- 62^6 = 약 568억개 >= 90억\n\n따라서 최소 6글자를 지원해야함",
+			"link": null
 		},
 		{
 			"id": "xfcKrt8IU57CwhtoEh0J4",
@@ -1531,10 +1536,6 @@
 					"type": "text"
 				},
 				{
-					"type": "text",
-					"id": "NSFBFRdJ"
-				},
-				{
 					"id": "r9TyBcO7iabnrB08zx8SH",
 					"type": "arrow"
 				}
@@ -1582,7 +1583,7 @@
 			"fontFamily": 5,
 			"textAlign": "center",
 			"verticalAlign": "middle",
-			"containerId": "co_xrsMJzKbYZO9dGA9An",
+			"containerId": null,
 			"originalText": "로드밸런서",
 			"autoResize": true,
 			"lineHeight": 1.25,
@@ -2057,7 +2058,7 @@
 			"type": "text",
 			"x": 2022.019984679522,
 			"y": 995.1196178812327,
-			"width": 765.7796630859375,
+			"width": 763.9996948242188,
 			"height": 525,
 			"angle": 0,
 			"strokeColor": "#1e1e1e",
@@ -2091,7 +2092,8 @@
 			"lineHeight": 1.25,
 			"labelPosition": null,
 			"hasTextLink": false,
-			"rawText": "Q. DB에서\n\n\n- 매번 다른 해시값을 생성해주는 방식 -> bitly\n- 일단 DB에서 확인하는(?) 방식\n\n\n하루 1억개를 DB에서 매번 있는지 확인하는 것이 과연 좋을까?\n\n\nQ. 캐싱을 할거라면 같은 게 있는지 확인하는 게 낫지않을까?\n- 원본 url을 주면 짧은 url을 바로 반환하려면 ..\n\nA. 그러면 미리 key들을 여러개 만들어두고 하나씩 빼서주는 서비스를 쓰는게 낫지않을까?\n미리 고정된 해시 키들이 잇는 집합이 있고.\nkey-value 형식.\n그래서 따로 키 생성 서비스를 둘 수 있을 거 같다.\n\n\n\n"
+			"rawText": "Q. DB에서\n\n\n- 매번 다른 해시값을 생성해주는 방식 -> bitly\n- 일단 DB에서 확인하는(?) 방식\n\n\n하루 1억개를 DB에서 매번 있는지 확인하는 것이 과연 좋을까?\n\n\nQ. 캐싱을 할거라면 같은 게 있는지 확인하는 게 낫지않을까?\n- 원본 url을 주면 짧은 url을 바로 반환하려면 ..\n\nA. 그러면 미리 key들을 여러개 만들어두고 하나씩 빼서주는 서비스를 쓰는게 낫지않을까?\n미리 고정된 해시 키들이 잇는 집합이 있고.\nkey-value 형식.\n그래서 따로 키 생성 서비스를 둘 수 있을 거 같다.\n\n\n\n",
+			"link": null
 		},
 		{
 			"id": "w6KaWR8R",
@@ -2930,7 +2932,7 @@
 			"type": "text",
 			"x": 427.7800897013855,
 			"y": 1442.0744761195047,
-			"width": 81.29997253417969,
+			"width": 80.47996520996094,
 			"height": 50,
 			"angle": 0,
 			"strokeColor": "#e03131",
@@ -3623,10 +3625,10 @@
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": -471.285259289309,
-		"scrollY": -717.2127275163326,
+		"scrollX": -261.0914065716852,
+		"scrollY": 150.05595156829594,
 		"zoom": {
-			"value": 0.844404
+			"value": 0.726088
 		},
 		"currentItemRoundness": "round",
 		"gridSize": 20,
@@ -3659,5 +3661,6 @@
 		"isMidpointSnappingEnabled": true,
 		"boxSelectionMode": "contain"
 	},
+	"prevTextMode": "parsed",
 	"files": {}
 }
